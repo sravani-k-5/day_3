@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>User Dashboard</h1>
+        <div id="user-list">
+            <h2>Users</h2>
+            <ul id="users"></ul>
+        </div>
+        <div id="user-form">
+            <h2 id="form-title">Add User</h2>
+            <form id="form">
+                <input type="hidden" id="user-id">
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                <label for="username">Username:</label>
+                <input type="text" id="username" required>
+                <button type="submit" id="submit-btn">Add User</button>
+                <button type="button" id="cancel-btn" style="display:none;">Cancel</button>
+            </form>
+        </div>
+    </div>
+    <script src="scripts/app.js"></script>
+</body>
+</html>
